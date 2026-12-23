@@ -318,6 +318,7 @@ A curated list of awesome platforms, tools, practices and resources that helps r
 - <img src="https://img.shields.io/github/stars/awslabs/mcp?style=social" height="17" align="texttop"/> [awslabs/mcp](https://github.com/awslabs/mcp) - AWS MCP Servers — helping you get the most out of AWS, wherever you use MCP
 - <img src="https://img.shields.io/github/stars/sooperset/mcp-atlassian?style=social" height="17" align="texttop"/> [mcp-atlassian](https://github.com/sooperset/mcp-atlassian) - MCP server for Atlassian tools (Confluence, Jira)
 - <img src="https://img.shields.io/github/stars/bytebase/dbhub?style=social" height="17" align="texttop"/> [dbhub](https://github.com/bytebase/dbhub) - zero-dependency, token-efficient database MCP server for Postgres, MySQL, SQL Server, MariaDB, SQLite
+- <img src="https://img.shields.io/github/stars/skipday-io/omni-mcp?style=social" height="17" align="texttop"/> [omni-mcp](https://github.com/skipday-io/omni-mcp) - Self-hosted, zero-build TypeScript MCP server with OAuth 2.1 + PKCE and reverse SSH tunnels connecting VPS, macOS, Linux, and Android (Termux) devices to AI assistants over HTTPS
 
 [Back to Table of Contents](#table-of-contents)
 
